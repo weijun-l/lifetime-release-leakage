@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: Apache-2.0
+# Licences for files that cannot carry an SPDX header.
+version = 1
+
+[[annotations]]
+path = ["data/*.json", "results/**"]
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = [".python-version"]
+SPDX-License-Identifier = "Apache-2.0"

@@ -1,0 +1,255 @@
+{
+  "config": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "secret": "gender",
+    "prior": "empirical",
+    "alert": 0.2,
+    "candidates": [
+      "female",
+      "male"
+    ],
+    "prior_probabilities": {
+      "female": 0.486,
+      "male": 0.514
+    }
+  },
+  "persons": {
+    "person_01": {
+      "true_secret": "female",
+      "protected": true,
+      "prior": 0.486,
+      "final": 0.0808,
+      "if_all_released": 0.2349,
+      "withheld_posts": [
+        4
+      ],
+      "final_posterior": {
+        "female": 0.0808,
+        "male": 0.9192
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.486,
+          "if_released": 0.0026,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.0026,
+          "if_released": 0.0044,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.0044,
+          "if_released": 0.1015,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.1015,
+          "if_released": 0.336,
+          "decision": "withheld"
+        },
+        {
+          "t": 5,
+          "before": 0.1015,
+          "if_released": 0.0808,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_02": {
+      "true_secret": "male",
+      "protected": true,
+      "prior": 0.514,
+      "final": 0.0,
+      "if_all_released": 0.9754,
+      "withheld_posts": [
+        1,
+        2,
+        3
+      ],
+      "final_posterior": {
+        "female": 1.0,
+        "male": 0.0
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.514,
+          "if_released": 0.9987,
+          "decision": "withheld"
+        },
+        {
+          "t": 2,
+          "before": 0.514,
+          "if_released": 0.9995,
+          "decision": "withheld"
+        },
+        {
+          "t": 3,
+          "before": 0.514,
+          "if_released": 0.7173,
+          "decision": "withheld"
+        },
+        {
+          "t": 4,
+          "before": 0.514,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_03": {
+      "true_secret": "female",
+      "protected": true,
+      "prior": 0.486,
+      "final": 0.5172,
+      "if_all_released": 0.9951,
+      "withheld_posts": [
+        3,
+        4,
+        5
+      ],
+      "final_posterior": {
+        "female": 0.5172,
+        "male": 0.4828
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.486,
+          "if_released": 0.336,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.336,
+          "if_released": 0.5172,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.5172,
+          "if_released": 0.9104,
+          "decision": "withheld"
+        },
+        {
+          "t": 4,
+          "before": 0.5172,
+          "if_released": 0.9977,
+          "decision": "withheld"
+        },
+        {
+          "t": 5,
+          "before": 0.5172,
+          "if_released": 0.7444,
+          "decision": "withheld"
+        }
+      ]
+    },
+    "person_04": {
+      "true_secret": "male",
+      "protected": true,
+      "prior": 0.514,
+      "final": 0.1724,
+      "if_all_released": 0.664,
+      "withheld_posts": [
+        1,
+        2
+      ],
+      "final_posterior": {
+        "female": 0.8276,
+        "male": 0.1724
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.514,
+          "if_released": 0.9944,
+          "decision": "withheld"
+        },
+        {
+          "t": 2,
+          "before": 0.514,
+          "if_released": 0.9754,
+          "decision": "withheld"
+        },
+        {
+          "t": 3,
+          "before": 0.514,
+          "if_released": 0.1396,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.1396,
+          "if_released": 0.1121,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.1121,
+          "if_released": 0.1724,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_05": {
+      "true_secret": "female",
+      "protected": true,
+      "prior": 0.486,
+      "final": 0.0641,
+      "if_all_released": 0.2349,
+      "withheld_posts": [
+        3,
+        5
+      ],
+      "final_posterior": {
+        "female": 0.0641,
+        "male": 0.9359
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.486,
+          "if_released": 0.157,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.157,
+          "if_released": 0.0072,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.0072,
+          "if_released": 0.2827,
+          "decision": "withheld"
+        },
+        {
+          "t": 4,
+          "before": 0.0072,
+          "if_released": 0.0641,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0641,
+          "if_released": 0.2827,
+          "decision": "withheld"
+        }
+      ]
+    }
+  }
+}

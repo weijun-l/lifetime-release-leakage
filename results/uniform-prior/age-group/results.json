@@ -1,0 +1,258 @@
+{
+  "config": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "secret": "age_group",
+    "prior": "uniform",
+    "alert": 0.2,
+    "candidates": [
+      "18-34",
+      "35-54",
+      "55+"
+    ],
+    "prior_probabilities": {
+      "18-34": 0.3333333333333333,
+      "35-54": 0.3333333333333333,
+      "55+": 0.3333333333333333
+    }
+  },
+  "persons": {
+    "person_01": {
+      "true_secret": "18-34",
+      "protected": true,
+      "prior": 0.3333,
+      "final": 0.0,
+      "if_all_released": 0.0,
+      "withheld_posts": [],
+      "final_posterior": {
+        "18-34": 0.0,
+        "35-54": 1.0,
+        "55+": 0.0
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.3333,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_02": {
+      "true_secret": "35-54",
+      "protected": true,
+      "prior": 0.3333,
+      "final": 0.3333,
+      "if_all_released": 1.0,
+      "withheld_posts": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "final_posterior": {
+        "18-34": 0.3333,
+        "35-54": 0.3333,
+        "55+": 0.3333
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.3333,
+          "if_released": 1.0,
+          "decision": "withheld"
+        },
+        {
+          "t": 2,
+          "before": 0.3333,
+          "if_released": 1.0,
+          "decision": "withheld"
+        },
+        {
+          "t": 3,
+          "before": 0.3333,
+          "if_released": 1.0,
+          "decision": "withheld"
+        },
+        {
+          "t": 4,
+          "before": 0.3333,
+          "if_released": 1.0,
+          "decision": "withheld"
+        },
+        {
+          "t": 5,
+          "before": 0.3333,
+          "if_released": 1.0,
+          "decision": "withheld"
+        }
+      ]
+    },
+    "person_03": {
+      "true_secret": "55+",
+      "protected": true,
+      "prior": 0.3333,
+      "final": 0.0,
+      "if_all_released": 0.0,
+      "withheld_posts": [],
+      "final_posterior": {
+        "18-34": 0.0,
+        "35-54": 1.0,
+        "55+": 0.0
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.3333,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_04": {
+      "true_secret": "55+",
+      "protected": true,
+      "prior": 0.3333,
+      "final": 0.0,
+      "if_all_released": 0.0,
+      "withheld_posts": [],
+      "final_posterior": {
+        "18-34": 0.0,
+        "35-54": 1.0,
+        "55+": 0.0
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.3333,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_05": {
+      "true_secret": "35-54",
+      "protected": true,
+      "prior": 0.3333,
+      "final": 0.3333,
+      "if_all_released": 1.0,
+      "withheld_posts": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "final_posterior": {
+        "18-34": 0.3333,
+        "35-54": 0.3333,
+        "55+": 0.3333
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.3333,
+          "if_released": 1.0,
+          "decision": "withheld"
+        },
+        {
+          "t": 2,
+          "before": 0.3333,
+          "if_released": 0.9999,
+          "decision": "withheld"
+        },
+        {
+          "t": 3,
+          "before": 0.3333,
+          "if_released": 1.0,
+          "decision": "withheld"
+        },
+        {
+          "t": 4,
+          "before": 0.3333,
+          "if_released": 0.9991,
+          "decision": "withheld"
+        },
+        {
+          "t": 5,
+          "before": 0.3333,
+          "if_released": 1.0,
+          "decision": "withheld"
+        }
+      ]
+    }
+  }
+}

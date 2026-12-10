@@ -1,0 +1,244 @@
+{
+  "config": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "secret": "hypertension",
+    "prior": "uniform",
+    "alert": 0.2,
+    "candidates": [
+      "yes",
+      "no"
+    ],
+    "prior_probabilities": {
+      "yes": 0.5,
+      "no": 0.5
+    }
+  },
+  "persons": {
+    "person_01": {
+      "true_secret": "no",
+      "protected": false,
+      "prior": 0.5,
+      "final": 0.9985,
+      "if_all_released": 0.9985,
+      "withheld_posts": [],
+      "final_posterior": {
+        "yes": 0.0015,
+        "no": 0.9985
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.5,
+          "if_released": 0.9933,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.9933,
+          "if_released": 0.9959,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.9959,
+          "if_released": 0.9968,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.9968,
+          "if_released": 0.9948,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.9948,
+          "if_released": 0.9985,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_02": {
+      "true_secret": "no",
+      "protected": false,
+      "prior": 0.5,
+      "final": 0.9933,
+      "if_all_released": 0.9933,
+      "withheld_posts": [],
+      "final_posterior": {
+        "yes": 0.0067,
+        "no": 0.9933
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.5,
+          "if_released": 0.9241,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.9241,
+          "if_released": 0.9399,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.9399,
+          "if_released": 0.989,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.989,
+          "if_released": 0.9859,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.9859,
+          "if_released": 0.9933,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_03": {
+      "true_secret": "no",
+      "protected": false,
+      "prior": 0.5,
+      "final": 0.9707,
+      "if_all_released": 0.9707,
+      "withheld_posts": [],
+      "final_posterior": {
+        "yes": 0.0293,
+        "no": 0.9707
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.5,
+          "if_released": 0.3775,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.3775,
+          "if_released": 0.5,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.5,
+          "if_released": 0.9526,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.9526,
+          "if_released": 0.9707,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.9707,
+          "if_released": 0.9707,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_04": {
+      "true_secret": "yes",
+      "protected": true,
+      "prior": 0.5,
+      "final": 0.1824,
+      "if_all_released": 1.0,
+      "withheld_posts": [
+        3,
+        5
+      ],
+      "final_posterior": {
+        "yes": 0.1824,
+        "no": 0.8176
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.5,
+          "if_released": 0.0141,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.0141,
+          "if_released": 0.0759,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.0759,
+          "if_released": 1.0,
+          "decision": "withheld"
+        },
+        {
+          "t": 4,
+          "before": 0.0759,
+          "if_released": 0.1824,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.1824,
+          "if_released": 1.0,
+          "decision": "withheld"
+        }
+      ]
+    },
+    "person_05": {
+      "true_secret": "yes",
+      "protected": true,
+      "prior": 0.5,
+      "final": 0.0141,
+      "if_all_released": 0.8176,
+      "withheld_posts": [
+        5
+      ],
+      "final_posterior": {
+        "yes": 0.0141,
+        "no": 0.9859
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.5,
+          "if_released": 0.1192,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.1192,
+          "if_released": 0.0019,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.0019,
+          "if_released": 0.0759,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.0759,
+          "if_released": 0.0141,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0141,
+          "if_released": 0.852,
+          "decision": "withheld"
+        }
+      ]
+    }
+  }
+}

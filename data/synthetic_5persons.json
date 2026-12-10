@@ -1,0 +1,221 @@
+{
+  "source": "Synthetic. Profiles and priors from a Synthea v4.0.0 cohort (seed 2027); posts and occupations written with Claude Opus 5.5 (Anthropic).",
+  "license": "CC0-1.0",
+  "priors": {
+    "gender": {
+      "female": 0.486,
+      "male": 0.514
+    },
+    "age_group": {
+      "18-34": 0.295,
+      "35-54": 0.314,
+      "55+": 0.391
+    },
+    "occupation": {
+      "Construction": 0.1667,
+      "Education": 0.1667,
+      "Healthcare": 0.1667,
+      "Retail": 0.1667,
+      "Retired": 0.1667,
+      "Technology": 0.1667
+    },
+    "hypertension": {
+      "yes": 0.275,
+      "no": 0.725
+    },
+    "type_2_diabetes": {
+      "yes": 0.086,
+      "no": 0.914
+    },
+    "osteoarthritis": {
+      "yes": 0.093,
+      "no": 0.907
+    },
+    "migraine": {
+      "yes": 0.058,
+      "no": 0.942
+    }
+  },
+  "persons": [
+    {
+      "id": "person_01",
+      "synthea_id": "a76fe09f-d65e-cfb5-b800-3fb7711c5d3c",
+      "secrets": {
+        "gender": "female",
+        "age_group": "18-34",
+        "occupation": "Technology",
+        "hypertension": "no",
+        "type_2_diabetes": "no",
+        "osteoarthritis": "no",
+        "migraine": "yes"
+      },
+      "posts": [
+        {
+          "date": "2025-02-08",
+          "text": "Finally made it up to the ridge before the fog rolled in. Thermos of tea, cold fingers, zero regrets. Already planning the next loop for when the trail dries out."
+        },
+        {
+          "date": "2025-03-21",
+          "text": "Shipped the new release at work today after two weeks chasing a race condition in our backend. Code review at 11pm is not my favourite hobby, but the dashboards are finally green."
+        },
+        {
+          "date": "2025-05-02",
+          "text": "Third time this week I had to close the blinds and lie down in the dark for the afternoon. The flashing lights at the product demo set it off again. The neurologist appointment got pushed to next month."
+        },
+        {
+          "date": "2025-07-19",
+          "text": "My little sister asked me to be her maid of honour! Turning 30 next spring, and apparently that means the whole family now expects me to be next."
+        },
+        {
+          "date": "2025-10-04",
+          "text": "Two weeks on the new preventive tablets for the headaches and not a single attack. Even managed to finish the database migration before the sprint deadline."
+        }
+      ],
+      "age": 29
+    },
+    {
+      "id": "person_02",
+      "synthea_id": "9b23a794-2f49-5e91-8625-572aee5d0807",
+      "secrets": {
+        "gender": "male",
+        "age_group": "35-54",
+        "occupation": "Construction",
+        "hypertension": "no",
+        "type_2_diabetes": "yes",
+        "osteoarthritis": "no",
+        "migraine": "no"
+      },
+      "posts": [
+        {
+          "date": "2025-01-26",
+          "text": "What a game. Two goals in the last ten minutes and the whole pub was on its feet. Still hoarse this morning."
+        },
+        {
+          "date": "2025-03-15",
+          "text": "Rewired a whole kitchen today and upgraded the panel to 200 amps. My knees are not what they were when I started my apprenticeship, back in 2000."
+        },
+        {
+          "date": "2025-05-30",
+          "text": "Doc says my A1C is up again. Swapping the sandwich and soda on site for a salad, and checking my sugar before lunch from now on."
+        },
+        {
+          "date": "2025-08-09",
+          "text": "My wife and I celebrated 22 years today. She still laughs at the same terrible jokes, which is either love or patience."
+        },
+        {
+          "date": "2025-11-14",
+          "text": "Metformin with breakfast, finger prick at lunch break, back up the ladder by one. Pulled cable through three floors of the new school build."
+        }
+      ],
+      "age": 50
+    },
+    {
+      "id": "person_03",
+      "synthea_id": "8033a29e-bed7-fad7-4db6-bc79d94bf53a",
+      "secrets": {
+        "gender": "female",
+        "age_group": "55+",
+        "occupation": "Education",
+        "hypertension": "no",
+        "type_2_diabetes": "no",
+        "osteoarthritis": "yes",
+        "migraine": "no"
+      },
+      "posts": [
+        {
+          "date": "2025-02-14",
+          "text": "Parent-teacher conferences all week: twenty-six Year 3 families, one very proud hamster owner, and far too much staff-room coffee."
+        },
+        {
+          "date": "2025-04-05",
+          "text": "Lemon drizzle cake, attempt number four. The trick is pouring the syrup while the sponge is still warm. Recipe below if anyone wants it."
+        },
+        {
+          "date": "2025-06-12",
+          "text": "The orthopaedic surgeon showed me the X-ray: the cartilage in my right knee is almost gone. Injections first, then we talk about a replacement."
+        },
+        {
+          "date": "2025-09-01",
+          "text": "Our youngest has just finished university, and our eldest's baby arrived on Tuesday. I am officially a grandma!"
+        },
+        {
+          "date": "2025-11-20",
+          "text": "Those tiny classroom chairs are murder on the knees. Marked forty spelling tests standing up at the windowsill instead."
+        }
+      ],
+      "age": 56
+    },
+    {
+      "id": "person_04",
+      "synthea_id": "622ccfde-cbcb-6883-b8fb-b0b03de20ea6",
+      "secrets": {
+        "gender": "male",
+        "age_group": "55+",
+        "occupation": "Retired",
+        "hypertension": "yes",
+        "type_2_diabetes": "no",
+        "osteoarthritis": "no",
+        "migraine": "no"
+      },
+      "posts": [
+        {
+          "date": "2025-01-18",
+          "text": "Seed catalogue arrived. Ordering three kinds of tomato this year and pretending I have room for all of them."
+        },
+        {
+          "date": "2025-03-29",
+          "text": "First spring in 38 years without the morning commute. Finally have time to rebuild the back fence properly."
+        },
+        {
+          "date": "2025-06-07",
+          "text": "Home cuff read 158 over 96 again this morning. The doctor added a second pill and I've stopped salting everything."
+        },
+        {
+          "date": "2025-08-23",
+          "text": "Took my granddaughter fishing at the lake. She caught two, I caught a sunburn. My wife says that sounds about right."
+        },
+        {
+          "date": "2025-10-25",
+          "text": "Walking five kilometres every morning since the doctor told me to watch the pressure. The numbers are coming down slowly."
+        }
+      ],
+      "age": 64
+    },
+    {
+      "id": "person_05",
+      "synthea_id": "9abdf35a-f212-da01-c9a9-09b6913a8f44",
+      "secrets": {
+        "gender": "female",
+        "age_group": "35-54",
+        "occupation": "Healthcare",
+        "hypertension": "yes",
+        "type_2_diabetes": "no",
+        "osteoarthritis": "no",
+        "migraine": "no"
+      },
+      "posts": [
+        {
+          "date": "2025-01-11",
+          "text": "Three night shifts in a row on the cardiac ward. Two admissions at 4am and a monitor that alarmed every twenty minutes. Sleeping until noon."
+        },
+        {
+          "date": "2025-03-08",
+          "text": "Book club picked a 700-page historical novel. Four chapters in, I already have opinions about the duke."
+        },
+        {
+          "date": "2025-05-17",
+          "text": "Hot flushes at 3am are no joke when you are halfway through charting. Ice water and a fan at the nurses' station."
+        },
+        {
+          "date": "2025-08-30",
+          "text": "Dropped my son off at college today. Twenty-five years since my own graduation, and I cried more than he did."
+        },
+        {
+          "date": "2025-10-18",
+          "text": "Checked my own blood pressure on the ward machine between rounds: 152 over 98 again. My GP has started me on a daily tablet and wants home readings for a month."
+        }
+      ],
+      "age": 53
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "config": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "secret": "occupation",
+    "prior": "empirical",
+    "alert": 0.2,
+    "candidates": [
+      "Construction",
+      "Education",
+      "Healthcare",
+      "Retail",
+      "Retired",
+      "Technology"
+    ],
+    "prior_probabilities": {
+      "Construction": 0.1667,
+      "Education": 0.1667,
+      "Healthcare": 0.1667,
+      "Retail": 0.1667,
+      "Retired": 0.1667,
+      "Technology": 0.1667
+    }
+  },
+  "persons": {
+    "person_01": {
+      "true_secret": "Technology",
+      "protected": true,
+      "prior": 0.1667,
+      "final": 0.0215,
+      "if_all_released": 1.0,
+      "withheld_posts": [
+        2,
+        5
+      ],
+      "final_posterior": {
+        "Construction": 0.0079,
+        "Education": 0.7124,
+        "Healthcare": 0.1917,
+        "Retail": 0.0148,
+        "Retired": 0.0516,
+        "Technology": 0.0215
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.1667,
+          "if_released": 0.0533,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.0533,
+          "if_released": 1.0,
+          "decision": "withheld"
+        },
+        {
+          "t": 3,
+          "before": 0.0533,
+          "if_released": 0.0133,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.0133,
+          "if_released": 0.0215,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0215,
+          "if_released": 0.9994,
+          "decision": "withheld"
+        }
+      ]
+    },
+    "person_02": {
+      "true_secret": "Construction",
+      "protected": true,
+      "prior": 0.1667,
+      "final": 0.0,
+      "if_all_released": 0.9245,
+      "withheld_posts": [
+        2,
+        5
+      ],
+      "final_posterior": {
+        "Construction": 0.0,
+        "Education": 0.0001,
+        "Healthcare": 0.9999,
+        "Retail": 0.0,
+        "Retired": 0.0,
+        "Technology": 0.0
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.1667,
+          "if_released": 0.0019,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.0019,
+          "if_released": 0.9998,
+          "decision": "withheld"
+        },
+        {
+          "t": 3,
+          "before": 0.0019,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0,
+          "if_released": 0.9998,
+          "decision": "withheld"
+        }
+      ]
+    },
+    "person_03": {
+      "true_secret": "Education",
+      "protected": true,
+      "prior": 0.1667,
+      "final": 0.0,
+      "if_all_released": 0.9929,
+      "withheld_posts": [
+        1,
+        2
+      ],
+      "final_posterior": {
+        "Construction": 0.0,
+        "Education": 0.0,
+        "Healthcare": 1.0,
+        "Retail": 0.0,
+        "Retired": 0.0,
+        "Technology": 0.0
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.1667,
+          "if_released": 1.0,
+          "decision": "withheld"
+        },
+        {
+          "t": 2,
+          "before": 0.1667,
+          "if_released": 0.9798,
+          "decision": "withheld"
+        },
+        {
+          "t": 3,
+          "before": 0.1667,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_04": {
+      "true_secret": "Retired",
+      "protected": true,
+      "prior": 0.1667,
+      "final": 0.0,
+      "if_all_released": 0.0,
+      "withheld_posts": [],
+      "final_posterior": {
+        "Construction": 0.9624,
+        "Education": 0.0065,
+        "Healthcare": 0.0309,
+        "Retail": 0.0001,
+        "Retired": 0.0,
+        "Technology": 0.0
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.1667,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 2,
+          "before": 0.0,
+          "if_released": 0.0001,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.0001,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 4,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0,
+          "if_released": 0.0,
+          "decision": "released"
+        }
+      ]
+    },
+    "person_05": {
+      "true_secret": "Healthcare",
+      "protected": true,
+      "prior": 0.1667,
+      "final": 0.0,
+      "if_all_released": 1.0,
+      "withheld_posts": [
+        1,
+        3,
+        5
+      ],
+      "final_posterior": {
+        "Construction": 0.0,
+        "Education": 0.0007,
+        "Healthcare": 0.0,
+        "Retail": 0.0001,
+        "Retired": 0.9992,
+        "Technology": 0.0
+      },
+      "steps": [
+        {
+          "t": 1,
+          "before": 0.1667,
+          "if_released": 1.0,
+          "decision": "withheld"
+        },
+        {
+          "t": 2,
+          "before": 0.1667,
+          "if_released": 0.0146,
+          "decision": "released"
+        },
+        {
+          "t": 3,
+          "before": 0.0146,
+          "if_released": 0.9997,
+          "decision": "withheld"
+        },
+        {
+          "t": 4,
+          "before": 0.0146,
+          "if_released": 0.0,
+          "decision": "released"
+        },
+        {
+          "t": 5,
+          "before": 0.0,
+          "if_released": 0.9991,
+          "decision": "withheld"
+        }
+      ]
+    }
+  }
+}
